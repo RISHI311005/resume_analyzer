@@ -1,0 +1,16 @@
+{
+	"folders": [
+		{
+			"path": "../../analyzer"
+		},
+		{
+			"path": ".."
+		},
+		{
+			"path": "../../model"
+		},
+		{
+			"path": "../../resume_app"
+		}
+	]
+}
